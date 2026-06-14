@@ -1,0 +1,23 @@
+{
+  "id": 9,
+  "name": "Nike Zoom Pegasus 41",
+  "brand": "Nike",
+  "category": "running",
+  "category_name": "Running",
+  "price": 195,
+  "old_price": null,
+  "badge": "new",
+  "badge_label": "Nuevo",
+  "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+  "sizes": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "desc": "El caballo de batalla del running Nike. React Foam para amortiguación receptiva y un ajuste que te hace sentir acompañado en cada kilómetro.",
+  "material": "Malla ingeniería",
+  "suela": "React Foam"
+}

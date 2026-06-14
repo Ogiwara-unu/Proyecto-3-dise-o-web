@@ -1,0 +1,23 @@
+{
+  "id": 10,
+  "name": "Adidas Ultraboost 23",
+  "brand": "Adidas",
+  "category": "running",
+  "category_name": "Running",
+  "price": 250,
+  "old_price": 300,
+  "badge": "sale",
+  "badge_label": "Oferta",
+  "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80",
+  "sizes": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "desc": "Tecnología Boost para retorno de energía sin igual. La entresuela continental rubber garantiza agarre en cualquier superficie.",
+  "material": "Primeknit",
+  "suela": "Boost + Continental Rubber"
+}

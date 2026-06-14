@@ -1,0 +1,25 @@
+{
+  "id": 14,
+  "name": "New Balance 990v5 Kids",
+  "brand": "New Balance",
+  "category": "infantil",
+  "category_name": "Niños",
+  "price": 70,
+  "old_price": null,
+  "badge": "new",
+  "badge_label": "Nuevo",
+  "img": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=400&q=80",
+  "sizes": [
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35
+  ],
+  "desc": "Construido en EE.UU., el 990v5 para niños ofrece la misma calidad premium que la versión adulto en tallas pediátricas.",
+  "material": "Cuero / Malla",
+  "suela": "ENCAP"
+}

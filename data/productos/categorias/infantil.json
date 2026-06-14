@@ -1,0 +1,86 @@
+{
+  "category_id": "infantil",
+  "category_name": "Ninos",
+  "category_icon": "bi-balloon-heart",
+  "products": [
+    {
+      "id": 13,
+      "name": "Skechers DLites Ninos",
+      "brand": "Skechers",
+      "category": "infantil",
+      "category_name": "Niños",
+      "price": 55,
+      "old_price": null,
+      "badge": null,
+      "badge_label": null,
+      "img": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80",
+      "sizes": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "desc": "Con luces LED intermitentes y suela Memory Foam, los D'Lites son el calzado favorito de los pequeños aventureros.",
+      "material": "Sintético / Malla",
+      "suela": "Memory Foam",
+      "_stem": "skechers-dlites-ninos"
+    },
+    {
+      "id": 14,
+      "name": "New Balance 990v5 Kids",
+      "brand": "New Balance",
+      "category": "infantil",
+      "category_name": "Niños",
+      "price": 70,
+      "old_price": null,
+      "badge": "new",
+      "badge_label": "Nuevo",
+      "img": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=400&q=80",
+      "sizes": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "desc": "Construido en EE.UU., el 990v5 para niños ofrece la misma calidad premium que la versión adulto en tallas pediátricas.",
+      "material": "Cuero / Malla",
+      "suela": "ENCAP",
+      "_stem": "new-balance-990v5-kids"
+    }
+  ],
+  "total": 2,
+  "categories": [
+    {
+      "id": "running",
+      "name": "Running",
+      "icon": "bi-activity"
+    },
+    {
+      "id": "casual",
+      "name": "Casual",
+      "icon": "bi-person-walking"
+    },
+    {
+      "id": "formal",
+      "name": "Formal",
+      "icon": "bi-briefcase"
+    },
+    {
+      "id": "mujer",
+      "name": "Mujer",
+      "icon": "bi-stars"
+    },
+    {
+      "id": "infantil",
+      "name": "Ninos",
+      "icon": "bi-balloon-heart"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "category_id": "running",
+  "category_name": "Running",
+  "category_icon": "bi-activity",
+  "products": [
+    {
+      "id": 3,
+      "name": "Nike Air Max 90",
+      "brand": "Nike",
+      "category": "running",
+      "category_name": "Running",
+      "price": 180,
+      "old_price": 220,
+      "badge": "sale",
+      "badge_label": "Oferta",
+      "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+      "sizes": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "desc": "Una leyenda del running que trasciende el deporte. La unidad Air en el talón ofrece amortiguación excepcional en cada zancada.",
+      "material": "Sintético premium",
+      "suela": "Goma vulcanizada",
+      "_stem": "nike-air-max-90"
+    },
+    {
+      "id": 4,
+      "name": "New Balance 2002R",
+      "brand": "New Balance",
+      "category": "running",
+      "category_name": "Running",
+      "price": 155,
+      "old_price": null,
+      "badge": "hot",
+      "badge_label": "Hot",
+      "img": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=400&q=80",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "desc": "Inspirado en el modelo de running de los 90, el 2002R combina tecnología ABZORB y ENCAP para una comodidad insuperable.",
+      "material": "Cuero / Malla",
+      "suela": "ENCAP + ABZORB",
+      "_stem": "new-balance-2002r"
+    },
+    {
+      "id": 7,
+      "name": "Asics Gel-Nimbus 25",
+      "brand": "Asics",
+      "category": "running",
+      "category_name": "Running",
+      "price": 200,
+      "old_price": null,
+      "badge": "new",
+      "badge_label": "Nuevo",
+      "img": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80",
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "desc": "La amortiguación GEL de última generación absorbe el impacto y devuelve energía. Ideal para corredores de larga distancia que buscan máximo confort.",
+      "material": "Malla transpirable",
+      "suela": "GEL + FlyteFoam",
+      "_stem": "asics-gel-nimbus-25"
+    },
+    {
+      "id": 9,
+      "name": "Nike Zoom Pegasus 41",
+      "brand": "Nike",
+      "category": "running",
+      "category_name": "Running",
+      "price": 195,
+      "old_price": null,
+      "badge": "new",
+      "badge_label": "Nuevo",
+      "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+      "sizes": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "desc": "El caballo de batalla del running Nike. React Foam para amortiguación receptiva y un ajuste que te hace sentir acompañado en cada kilómetro.",
+      "material": "Malla ingeniería",
+      "suela": "React Foam",
+      "_stem": "nike-zoom-pegasus-41"
+    },
+    {
+      "id": 10,
+      "name": "Adidas Ultraboost 23",
+      "brand": "Adidas",
+      "category": "running",
+      "category_name": "Running",
+      "price": 250,
+      "old_price": 300,
+      "badge": "sale",
+      "badge_label": "Oferta",
+      "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80",
+      "sizes": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "desc": "Tecnología Boost para retorno de energía sin igual. La entresuela continental rubber garantiza agarre en cualquier superficie.",
+      "material": "Primeknit",
+      "suela": "Boost + Continental Rubber",
+      "_stem": "adidas-ultraboost-23"
+    }
+  ],
+  "total": 5,
+  "categories": [
+    {
+      "id": "running",
+      "name": "Running",
+      "icon": "bi-activity"
+    },
+    {
+      "id": "casual",
+      "name": "Casual",
+      "icon": "bi-person-walking"
+    },
+    {
+      "id": "formal",
+      "name": "Formal",
+      "icon": "bi-briefcase"
+    },
+    {
+      "id": "mujer",
+      "name": "Mujer",
+      "icon": "bi-stars"
+    },
+    {
+      "id": "infantil",
+      "name": "Ninos",
+      "icon": "bi-balloon-heart"
+    }
+  ]
+}

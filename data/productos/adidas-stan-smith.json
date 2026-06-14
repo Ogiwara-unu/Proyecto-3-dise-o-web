@@ -1,0 +1,24 @@
+{
+  "id": 16,
+  "name": "Adidas Stan Smith",
+  "brand": "Adidas",
+  "category": "formal",
+  "category_name": "Formal",
+  "price": 100,
+  "old_price": null,
+  "badge": null,
+  "badge_label": null,
+  "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80",
+  "sizes": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "desc": "Nacido en las canchas, conquistó el mundo. Minimalista, versátil y eterno. El Stan Smith es la definición del calzado atemporal.",
+  "material": "Cuero liso",
+  "suela": "Goma"
+}

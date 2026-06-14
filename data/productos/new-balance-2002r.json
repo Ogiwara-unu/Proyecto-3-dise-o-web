@@ -1,0 +1,25 @@
+{
+  "id": 4,
+  "name": "New Balance 2002R",
+  "brand": "New Balance",
+  "category": "running",
+  "category_name": "Running",
+  "price": 155,
+  "old_price": null,
+  "badge": "hot",
+  "badge_label": "Hot",
+  "img": "https://images.unsplash.com/photo-1539185441755-769473a23570?w=400&q=80",
+  "sizes": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "desc": "Inspirado en el modelo de running de los 90, el 2002R combina tecnología ABZORB y ENCAP para una comodidad insuperable.",
+  "material": "Cuero / Malla",
+  "suela": "ENCAP + ABZORB"
+}

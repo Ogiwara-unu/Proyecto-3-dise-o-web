@@ -1,0 +1,23 @@
+{
+  "id": 5,
+  "name": "Puma Suede Classic",
+  "brand": "Puma",
+  "category": "casual",
+  "category_name": "Casual",
+  "price": 90,
+  "old_price": null,
+  "badge": null,
+  "badge_label": null,
+  "img": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=400&q=80",
+  "sizes": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "desc": "Un clásico que nunca pasa de moda. La parte superior de gamuza premium y la suela de goma formMstrip hacen del Suede un calzado versátil para cualquier ocasión.",
+  "material": "Gamuza premium",
+  "suela": "Goma formMstrip"
+}

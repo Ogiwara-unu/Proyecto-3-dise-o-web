@@ -1,0 +1,23 @@
+{
+  "id": 1,
+  "name": "New Balance 550",
+  "brand": "New Balance",
+  "category": "casual",
+  "category_name": "Casual",
+  "price": 130,
+  "old_price": null,
+  "badge": "new",
+  "badge_label": "Nuevo",
+  "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+  "sizes": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "desc": "El 550 surgió en 1989 y dejó su huella en las canchas de baloncesto de la era. Ahora regresa con el mismo espíritu retro adaptado a los tiempos modernos. Suela de goma resistente, parte superior de cuero premium.",
+  "material": "Cuero premium",
+  "suela": "Goma resistente"
+}

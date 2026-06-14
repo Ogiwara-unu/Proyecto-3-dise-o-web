@@ -1,0 +1,42 @@
+{
+  "site_title": "STRYDE",
+  "description": "Tu tienda de calzado premium. Running, casual, formal y más.",
+  "nav": [
+    { "label": "Inicio",      "url": "index.html" },
+    { "label": "Categorías",  "url": "productos/index.html" },
+    { "label": "Creadores",   "url": "creators.html" },
+    { "label": "Búsqueda",    "url": "busqueda.html" }
+  ],
+  "categories": [
+    { "id": "running",  "name": "Running",  "icon": "bi-activity",       "class": "cat-running" },
+    { "id": "casual",   "name": "Casual",   "icon": "bi-person-walking", "class": "cat-casual" },
+    { "id": "formal",   "name": "Formal",   "icon": "bi-briefcase",      "class": "cat-formal" },
+    { "id": "mujer",    "name": "Mujer",    "icon": "bi-stars",          "class": "cat-deportivo-mujer" },
+    { "id": "infantil", "name": "Niños",    "icon": "bi-balloon-heart",  "class": "cat-infantil" }
+  ],
+  "hero": {
+    "eyebrow": "Nueva Colección 2025",
+    "title_line1": "El paso que",
+    "title_line2": "te define",
+    "subtitle": "Descubrí las últimas tendencias en calzado deportivo, casual y formal. Calidad premium, estilo sin límites.",
+    "stats": [
+      { "number": "30+", "label": "Modelos" },
+      { "number": "6",   "label": "Marcas" },
+      { "number": "5",   "label": "Categorías" }
+    ]
+  },
+  "features": [
+    { "icon": "bi-rocket-takeoff", "title": "Envío Rápido",   "desc": "Entrega en 24-48 horas en todo el país. Gratis en pedidos mayores a $150." },
+    { "icon": "bi-arrow-left-right","title": "Cambios Fáciles","desc": "30 días para cambios y devoluciones sin preguntas. Tu satisfacción es nuestra prioridad." },
+    { "icon": "bi-patch-check",    "title": "Garantía",       "desc": "Todos nuestros productos son 100% originales con garantía del fabricante." },
+    { "icon": "bi-shield-lock",    "title": "Pago Seguro",    "desc": "Tarjeta, transferencia o contra entrega. Encriptación SSL en todas las transacciones." }
+  ],
+  "footer": {
+    "about": "Calzado premium para cada estilo de vida. Desde el running hasta el formal, tenemos el par perfecto para vos.",
+    "contact": {
+      "email": "soporte@stryde.com",
+      "phone": "+506 2222-0000",
+      "location": "San José, Costa Rica"
+    }
+  }
+}

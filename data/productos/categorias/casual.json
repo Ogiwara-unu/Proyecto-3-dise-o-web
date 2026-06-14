@@ -1,0 +1,133 @@
+{
+  "category_id": "casual",
+  "category_name": "Casual",
+  "category_icon": "bi-person-walking",
+  "products": [
+    {
+      "id": 1,
+      "name": "New Balance 550",
+      "brand": "New Balance",
+      "category": "casual",
+      "category_name": "Casual",
+      "price": 130,
+      "old_price": null,
+      "badge": "new",
+      "badge_label": "Nuevo",
+      "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "desc": "El 550 surgió en 1989 y dejó su huella en las canchas de baloncesto de la era. Ahora regresa con el mismo espíritu retro adaptado a los tiempos modernos. Suela de goma resistente, parte superior de cuero premium.",
+      "material": "Cuero premium",
+      "suela": "Goma resistente",
+      "_stem": "new-balance-550"
+    },
+    {
+      "id": 2,
+      "name": "Adidas Samba OG",
+      "brand": "Adidas",
+      "category": "casual",
+      "category_name": "Casual",
+      "price": 200,
+      "old_price": null,
+      "badge": null,
+      "badge_label": null,
+      "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "desc": "El icónico Samba ha conquistado campos de fútbol y calles por igual desde los años 50. Cuero suave, suela de goma dentada clásica y la inconfundible franja de gamuza.",
+      "material": "Cuero / Gamuza",
+      "suela": "Goma dentada",
+      "_stem": "adidas-samba-og"
+    },
+    {
+      "id": 5,
+      "name": "Puma Suede Classic",
+      "brand": "Puma",
+      "category": "casual",
+      "category_name": "Casual",
+      "price": 90,
+      "old_price": null,
+      "badge": null,
+      "badge_label": null,
+      "img": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=400&q=80",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "desc": "Un clásico que nunca pasa de moda. La parte superior de gamuza premium y la suela de goma formMstrip hacen del Suede un calzado versátil para cualquier ocasión.",
+      "material": "Gamuza premium",
+      "suela": "Goma formMstrip",
+      "_stem": "puma-suede-classic"
+    },
+    {
+      "id": 8,
+      "name": "Vans Old Skool",
+      "brand": "Vans",
+      "category": "casual",
+      "category_name": "Casual",
+      "price": 75,
+      "old_price": null,
+      "badge": null,
+      "badge_label": null,
+      "img": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&q=80",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "desc": "El primer calzado con el icónico Jazz Stripe. Canvas y gamuza de alta resistencia con forro de tela para comodidad todo el día.",
+      "material": "Canvas / Gamuza",
+      "suela": "Vulcanizada Waffle",
+      "_stem": "vans-old-skool"
+    }
+  ],
+  "total": 4,
+  "categories": [
+    {
+      "id": "running",
+      "name": "Running",
+      "icon": "bi-activity"
+    },
+    {
+      "id": "casual",
+      "name": "Casual",
+      "icon": "bi-person-walking"
+    },
+    {
+      "id": "formal",
+      "name": "Formal",
+      "icon": "bi-briefcase"
+    },
+    {
+      "id": "mujer",
+      "name": "Mujer",
+      "icon": "bi-stars"
+    },
+    {
+      "id": "infantil",
+      "name": "Ninos",
+      "icon": "bi-balloon-heart"
+    }
+  ]
+}

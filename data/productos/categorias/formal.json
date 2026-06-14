@@ -1,0 +1,107 @@
+{
+  "category_id": "formal",
+  "category_name": "Formal",
+  "category_icon": "bi-briefcase",
+  "products": [
+    {
+      "id": 6,
+      "name": "Reebok Club C 85",
+      "brand": "Reebok",
+      "category": "formal",
+      "category_name": "Formal",
+      "price": 85,
+      "old_price": 110,
+      "badge": "sale",
+      "badge_label": "Oferta",
+      "img": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80",
+      "sizes": [
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "desc": "El Club C nació en las canchas de tenis y se convirtió en ícono del streetwear. Cuero limpio, suela de goma y detalles mínimos para un look siempre elegante.",
+      "material": "Cuero liso",
+      "suela": "Goma",
+      "_stem": "reebok-club-c-85"
+    },
+    {
+      "id": 15,
+      "name": "Oxford Premium Cuero",
+      "brand": "Clarks",
+      "category": "formal",
+      "category_name": "Formal",
+      "price": 160,
+      "old_price": null,
+      "badge": null,
+      "badge_label": null,
+      "img": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80",
+      "sizes": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "desc": "Cuero de plena flor, suela de cuero y costura Goodyear Welt. El Oxford definitivo para ocasiones que exigen distinción.",
+      "material": "Cuero plena flor",
+      "suela": "Cuero Goodyear Welt",
+      "_stem": "oxford-premium-cuero"
+    },
+    {
+      "id": 16,
+      "name": "Adidas Stan Smith",
+      "brand": "Adidas",
+      "category": "formal",
+      "category_name": "Formal",
+      "price": 100,
+      "old_price": null,
+      "badge": null,
+      "badge_label": null,
+      "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80",
+      "sizes": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "desc": "Nacido en las canchas, conquistó el mundo. Minimalista, versátil y eterno. El Stan Smith es la definición del calzado atemporal.",
+      "material": "Cuero liso",
+      "suela": "Goma",
+      "_stem": "adidas-stan-smith"
+    }
+  ],
+  "total": 3,
+  "categories": [
+    {
+      "id": "running",
+      "name": "Running",
+      "icon": "bi-activity"
+    },
+    {
+      "id": "casual",
+      "name": "Casual",
+      "icon": "bi-person-walking"
+    },
+    {
+      "id": "formal",
+      "name": "Formal",
+      "icon": "bi-briefcase"
+    },
+    {
+      "id": "mujer",
+      "name": "Mujer",
+      "icon": "bi-stars"
+    },
+    {
+      "id": "infantil",
+      "name": "Ninos",
+      "icon": "bi-balloon-heart"
+    }
+  ]
+}

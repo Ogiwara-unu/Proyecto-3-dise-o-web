@@ -1,0 +1,84 @@
+{
+  "category_id": "mujer",
+  "category_name": "Mujer",
+  "category_icon": "bi-stars",
+  "products": [
+    {
+      "id": 11,
+      "name": "Nike Air Force 1 Mujer",
+      "brand": "Nike",
+      "category": "mujer",
+      "category_name": "Mujer",
+      "price": 120,
+      "old_price": null,
+      "badge": null,
+      "badge_label": null,
+      "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+      "sizes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "desc": "El Air Force 1 es un ícono de la cultura sneaker. En versión para mujer, ofrece el mismo estilo inconfundible con ajuste optimizado.",
+      "material": "Cuero liso",
+      "suela": "Air + Goma",
+      "_stem": "nike-air-force-1-mujer"
+    },
+    {
+      "id": 12,
+      "name": "Puma Cali Dream Mujer",
+      "brand": "Puma",
+      "category": "mujer",
+      "category_name": "Mujer",
+      "price": 110,
+      "old_price": 135,
+      "badge": "sale",
+      "badge_label": "Oferta",
+      "img": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=400&q=80",
+      "sizes": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40
+      ],
+      "desc": "Inspirado en el espíritu californiano libre. Cuero y gamuza premium, diseño chunky moderno y plataforma ligera.",
+      "material": "Cuero / Gamuza",
+      "suela": "Plataforma ligera",
+      "_stem": "puma-cali-dream-mujer"
+    }
+  ],
+  "total": 2,
+  "categories": [
+    {
+      "id": "running",
+      "name": "Running",
+      "icon": "bi-activity"
+    },
+    {
+      "id": "casual",
+      "name": "Casual",
+      "icon": "bi-person-walking"
+    },
+    {
+      "id": "formal",
+      "name": "Formal",
+      "icon": "bi-briefcase"
+    },
+    {
+      "id": "mujer",
+      "name": "Mujer",
+      "icon": "bi-stars"
+    },
+    {
+      "id": "infantil",
+      "name": "Ninos",
+      "icon": "bi-balloon-heart"
+    }
+  ]
+}

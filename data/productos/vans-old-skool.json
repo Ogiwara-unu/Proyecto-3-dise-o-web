@@ -1,0 +1,24 @@
+{
+  "id": 8,
+  "name": "Vans Old Skool",
+  "brand": "Vans",
+  "category": "casual",
+  "category_name": "Casual",
+  "price": 75,
+  "old_price": null,
+  "badge": null,
+  "badge_label": null,
+  "img": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=400&q=80",
+  "sizes": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "desc": "El primer calzado con el icónico Jazz Stripe. Canvas y gamuza de alta resistencia con forro de tela para comodidad todo el día.",
+  "material": "Canvas / Gamuza",
+  "suela": "Vulcanizada Waffle"
+}

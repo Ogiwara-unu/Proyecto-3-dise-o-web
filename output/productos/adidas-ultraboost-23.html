@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adidas Ultraboost 23 | STRYDE</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-stryde navbar-expand-lg">
+    <div class="container-fluid px-4">
+        <a class="navbar-brand" href="../index.html">STR<span>Y</span>DE</a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navContent" style="color:rgba(245,242,238,.7)">
+            <i class="bi bi-list" style="font-size:1.5rem"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navContent">
+            <ul class="navbar-nav mx-auto gap-1">
+                <li class="nav-item"><a class="nav-link-stryde" href="../index.html">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link-stryde active" href="index.html">Categorías</a></li>
+                <li class="nav-item"><a class="nav-link-stryde" href="../creators.html">Creadores</a></li>
+                <li class="nav-item"><a class="nav-link-stryde" href="../busqueda.html">Búsqueda</a></li>
+            </ul>
+            <div class="d-flex align-items-center gap-3">
+                <a class="cart-btn" href="../carrito.html">
+                    <i class="bi bi-bag"></i> Carrito
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="page-layout">
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="sidebar-section">
+            <div class="sidebar-title">Categorías</div>
+            <a class="sidebar-link" href="index.html"><span>Todos</span></a>
+            <a class="sidebar-linkactive" href="running.html"><span><i class="bi bi-activity me-1"></i> Running</span></a>
+            <a class="sidebar-link" href="casual.html"><span><i class="bi bi-person-walking me-1"></i> Casual</span></a>
+            <a class="sidebar-link" href="formal.html"><span><i class="bi bi-briefcase me-1"></i> Formal</span></a>
+            <a class="sidebar-link" href="mujer.html"><span><i class="bi bi-stars me-1"></i> Mujer</span></a>
+            <a class="sidebar-link" href="infantil.html"><span><i class="bi bi-balloon-heart me-1"></i> Niños</span></a>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <!-- BREADCRUMB -->
+        <nav class="breadcrumb-stryde">
+            <a href="../index.html">Inicio</a>
+            <span class="sep">›</span>
+            <a href="running.html">Running</a>
+            <span class="sep">›</span>
+            <span class="current">Adidas Ultraboost 23</span>
+        </nav>
+
+        <div class="row g-4 mb-5">
+            <!-- Imagen -->
+            <div class="col-md-6">
+                <div class="product-detail-img-wrap">
+                    <img id="main-img" src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80" alt="Adidas Ultraboost 23">
+                </div>
+                <div class="thumb-row">
+                    <div class="thumb active" onclick="setThumb(this, 'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80')">
+                        <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Info -->
+            <div class="col-md-6">
+                <div class="detail-brand">Adidas</div>
+                <h1 class="detail-title">Adidas Ultraboost 23</h1>
+                <div class="detail-price">
+                    $250
+                    <span class="detail-price-old">$300</span>
+                </div>
+
+                <div class="size-label">Talla — <span id="selected-size-label" style="color:var(--white)">Seleccionar</span></div>
+                <div class="size-grid">
+                    <button class="size-btn" onclick="selectSize(this, 10, 40)">40</button>
+                    <button class="size-btn" onclick="selectSize(this, 10, 41)">41</button>
+                    <button class="size-btn" onclick="selectSize(this, 10, 42)">42</button>
+                    <button class="size-btn" onclick="selectSize(this, 10, 43)">43</button>
+                    <button class="size-btn" onclick="selectSize(this, 10, 44)">44</button>
+                    <button class="size-btn" onclick="selectSize(this, 10, 45)">45</button>
+                </div>
+
+                <div style="display:flex;gap:.75rem;margin-bottom:2rem">
+                    <button class="btn-primary-stryde" style="flex:1" onclick="addToCartStatic(10, 'Adidas Ultraboost 23', 250, 'Adidas', 'https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80')">
+                        <i class="bi bi-bag-plus me-2"></i>Agregar al carrito
+                    </button>
+                    <a class="btn-outline-stryde" href="../carrito.html">
+                        <i class="bi bi-cart3"></i>
+                    </a>
+                </div>
+
+                <!-- Tabs -->
+                <div class="tabs-stryde">
+                    <button class="tab-btn active" onclick="switchTab(this,'tab-desc')">Descripción</button>
+                    <button class="tab-btn" onclick="switchTab(this,'tab-specs')">Especificaciones</button>
+                    <button class="tab-btn" onclick="switchTab(this,'tab-reviews')">Reseñas</button>
+                </div>
+                <div id="tab-desc" class="tab-pane active">
+                    <p>Tecnología Boost para retorno de energía sin igual. La entresuela continental rubber garantiza agarre en cualquier superficie.</p>
+                </div>
+                <div id="tab-specs" class="tab-pane">
+                    <table style="width:100%;font-size:.9rem">
+                        <tr><td style="padding:.4rem 0;color:var(--gray);width:40%">Marca</td><td>Adidas</td></tr>
+                        <tr><td style="padding:.4rem 0;color:var(--gray)">Categoría</td><td>Running</td></tr>
+                        <tr><td style="padding:.4rem 0;color:var(--gray)">Tallas disponibles</td>
+                            <td>40, 41, 42, 43, 44, 45</td>
+                        </tr>
+                        <tr><td style="padding:.4rem 0;color:var(--gray)">Material</td><td>Primeknit</td></tr>
+                        <tr><td style="padding:.4rem 0;color:var(--gray)">Suela</td><td>Boost + Continental Rubber</td></tr>
+                    </table>
+                </div>
+                <div id="tab-reviews" class="tab-pane">
+                    <div style="display:flex;align-items:center;gap:.5rem;margin-bottom:1rem">
+                        <span style="font-family:var(--font-display);font-size:2.5rem">4.7</span>
+                        <div>
+                            <div style="color:#f5a623;font-size:1rem">★★★★★</div>
+                            <div style="font-size:.78rem;color:var(--gray)">24 reseñas</div>
+                        </div>
+                    </div>
+                    <p>Gran calidad, muy cómodos desde el primer día. Totalmente recomendados.</p>
+                </div>
+
+                <!-- Accordion -->
+                <div class="accordion-stryde mt-3">
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                            Envío y devoluciones <span class="chevron"><i class="bi bi-chevron-down"></i></span>
+                        </button>
+                        <div class="accordion-body">
+                            Envío gratis en compras mayores a $150. Entrega en 24-48 horas hábiles. Cambios y devoluciones gratis dentro de los 30 días de la compra.
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button class="accordion-trigger" onclick="toggleAccordion(this)">
+                            Guía de tallas <span class="chevron"><i class="bi bi-chevron-down"></i></span>
+                        </button>
+                        <div class="accordion-body">
+                            Recomendamos elegir tu talla habitual. Si estás entre dos tallas, selecciona la mayor. Todos nuestros productos están calibrados según el estándar europeo.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Productos relacionados -->
+        <div class="section-header">
+            <h2 class="section-title">Ver más de <span>Running</span></h2>
+            <a class="section-link" href="running.html">Ver todos →</a>
+        </div>
+        <div style="text-align:center;padding:2rem;color:var(--gray);font-size:.9rem">
+            <a href="running.html" class="btn-primary-stryde">
+                <i class="bi bi-grid me-2"></i>Ver todos los productos de Running
+            </a>
+        </div>
+
+    </main>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer-stryde">
+    <div class="container-fluid px-4">
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2025 STRYDE — Todos los derechos reservados.</span>
+            <div class="footer-socials">
+                <a class="social-btn" href="#"><i class="bi bi-instagram"></i></a>
+                <a class="social-btn" href="#"><i class="bi bi-facebook"></i></a>
+                <a class="social-btn" href="#"><i class="bi bi-tiktok"></i></a>
+                <a class="social-btn" href="#"><i class="bi bi-twitter-x"></i></a>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+let selectedSize = null;
+function selectSize(btn, productId, size) {
+    document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    selectedSize = size;
+    const label = document.getElementById('selected-size-label');
+    if (label) label.textContent = size;
+}
+function addToCartStatic(id, name, price, brand, img) {
+    if (!selectedSize) { alert('Por favor seleccioná una talla'); return; }
+    let cart = JSON.parse(localStorage.getItem('stryde_cart') || '[]');
+    const key = `${id}-${selectedSize}`;
+    const existing = cart.find(i => i.key === key);
+    if (existing) { existing.qty++; }
+    else { cart.push({ key, productId: id, size: selectedSize, qty: 1, price, name, brand, img }); }
+    localStorage.setItem('stryde_cart', JSON.stringify(cart));
+    alert(`${name} agregado al carrito ✓`);
+}
+function switchTab(btn, tabId) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(tabId)?.classList.add('active');
+}
+function toggleAccordion(btn) {
+    const body = btn.nextElementSibling;
+    const isOpen = body.classList.contains('open');
+    document.querySelectorAll('.accordion-body').forEach(b => b.classList.remove('open'));
+    document.querySelectorAll('.accordion-trigger').forEach(t => t.classList.remove('open'));
+    if (!isOpen) { body.classList.add('open'); btn.classList.add('open'); }
+}
+function setThumb(el, src) {
+    document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+    el.classList.add('active');
+    document.getElementById('main-img').src = src;
+}
+</script>
+</body>
+</html>

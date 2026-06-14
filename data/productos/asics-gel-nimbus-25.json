@@ -1,0 +1,23 @@
+{
+  "id": 7,
+  "name": "Asics Gel-Nimbus 25",
+  "brand": "Asics",
+  "category": "running",
+  "category_name": "Running",
+  "price": 200,
+  "old_price": null,
+  "badge": "new",
+  "badge_label": "Nuevo",
+  "img": "https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=400&q=80",
+  "sizes": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "desc": "La amortiguación GEL de última generación absorbe el impacto y devuelve energía. Ideal para corredores de larga distancia que buscan máximo confort.",
+  "material": "Malla transpirable",
+  "suela": "GEL + FlyteFoam"
+}

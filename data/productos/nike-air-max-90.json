@@ -1,0 +1,23 @@
+{
+  "id": 3,
+  "name": "Nike Air Max 90",
+  "brand": "Nike",
+  "category": "running",
+  "category_name": "Running",
+  "price": 180,
+  "old_price": 220,
+  "badge": "sale",
+  "badge_label": "Oferta",
+  "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+  "sizes": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "desc": "Una leyenda del running que trasciende el deporte. La unidad Air en el talón ofrece amortiguación excepcional en cada zancada.",
+  "material": "Sintético premium",
+  "suela": "Goma vulcanizada"
+}

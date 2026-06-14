@@ -1,0 +1,24 @@
+{
+  "id": 11,
+  "name": "Nike Air Force 1 Mujer",
+  "brand": "Nike",
+  "category": "mujer",
+  "category_name": "Mujer",
+  "price": 120,
+  "old_price": null,
+  "badge": null,
+  "badge_label": null,
+  "img": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&q=80",
+  "sizes": [
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41
+  ],
+  "desc": "El Air Force 1 es un ícono de la cultura sneaker. En versión para mujer, ofrece el mismo estilo inconfundible con ajuste optimizado.",
+  "material": "Cuero liso",
+  "suela": "Air + Goma"
+}

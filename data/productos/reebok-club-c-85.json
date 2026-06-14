@@ -1,0 +1,22 @@
+{
+  "id": 6,
+  "name": "Reebok Club C 85",
+  "brand": "Reebok",
+  "category": "formal",
+  "category_name": "Formal",
+  "price": 85,
+  "old_price": 110,
+  "badge": "sale",
+  "badge_label": "Oferta",
+  "img": "https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=400&q=80",
+  "sizes": [
+    39,
+    40,
+    41,
+    42,
+    43
+  ],
+  "desc": "El Club C nació en las canchas de tenis y se convirtió en ícono del streetwear. Cuero limpio, suela de goma y detalles mínimos para un look siempre elegante.",
+  "material": "Cuero liso",
+  "suela": "Goma"
+}

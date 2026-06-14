@@ -1,0 +1,24 @@
+{
+  "id": 2,
+  "name": "Adidas Samba OG",
+  "brand": "Adidas",
+  "category": "casual",
+  "category_name": "Casual",
+  "price": 200,
+  "old_price": null,
+  "badge": null,
+  "badge_label": null,
+  "img": "https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?w=400&q=80",
+  "sizes": [
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "desc": "El icónico Samba ha conquistado campos de fútbol y calles por igual desde los años 50. Cuero suave, suela de goma dentada clásica y la inconfundible franja de gamuza.",
+  "material": "Cuero / Gamuza",
+  "suela": "Goma dentada"
+}
